@@ -1,0 +1,66 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#eef2f7,#d9e3f0);
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    width: 420px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #d0d6e0;
+}
+
+input[type="submit"] {
+    background: linear-gradient(135deg,#4b6cb7,#182848);
+    color: white;
+    border: none;
+    margin-top: 15px;
+    font-weight: bold;
+    letter-spacing: .5px;
+}
+
+input[type="submit"]:hover {
+    opacity: .9;
+}
+
+table {
+    width: 90%;
+    margin: 30px auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,.06);
+}
+
+th {
+    background: linear-gradient(135deg,#4b6cb7,#182848);
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+div[style*="background:#2c3e50"] {
+    background: linear-gradient(135deg,#4b6cb7,#182848) !important;
+    text-align: center;
+    font-weight: 500;
+}
